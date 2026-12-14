@@ -8,7 +8,7 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Datasets
+# Raw and generated datasets (keep images locally)
 raw_datasets/
 cleaned_datasets/
 dataset_review/
@@ -18,35 +18,13 @@ final_dataset_clean/
 # Old backup
 streamlit_app_old/
 
-# Model training scripts and reports
-model_training/*.py
+# Generated evaluation outputs
 model_training/baseline_evaluation/
 
-# Keep only the model used by the app and its labels
-model_training/saved_model/final_remake_model.keras
+# Model output files
 model_training/saved_model/*.png
 model_training/saved_model/*.csv
 model_training/saved_model/*.txt
-
-# Root dataset processing scripts
-check_*.py
-class_distribution.py
-clean_data.py
-combine_dataset.py
-create_textile_review_list.py
-duplicate_check.py
-final_dataset_report.py
-fix_fabric_duplicates.py
-image_quality_check.py
-inspect_data.py
-make_*.py
-move_duplicates.py
-organize_realwaste_textile.py
-prepare_dataset.py
-preview_*.py
-review_textile_possible_duplicates.py
-split_dataset.py
-stage_realwaste_textile.py
 
 # Preview images
 fabric_preview.jpg
